@@ -1,0 +1,12 @@
+Welcome to the moneywallet-examples wiki!
+
+== next ==
+
+* a
+* b
+** c
+* d
+
+== ciao ==
+
+partner
